@@ -1,0 +1,14 @@
+                       precision    recall  f1-score   support
+
+                  ALL       0.00      0.00      0.00         0
+         Brain Cancer       0.00      0.00      0.00         0
+        Breast Cancer       0.00      0.00      0.00         0
+      Cervical Cancer       0.00      0.00      0.00         0
+        Kidney Cancer       0.00      0.00      0.00         0
+Lung and Colon Cancer       1.00      1.00      1.00       998
+             Lymphoma       1.00      1.00      1.00     15000
+          Oral Cancer       1.00      1.00      1.00     10002
+
+             accuracy                           1.00     26000
+            macro avg       0.37      0.37      0.37     26000
+         weighted avg       1.00      1.00      1.00     26000
